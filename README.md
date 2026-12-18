@@ -38,6 +38,7 @@ The objective of this exercise is to learn the basics of Git and GitHub by makin
 | laghoubsarah-ship-it | [@laghoubsarah-ship-it](https://github.com/laghoubsarah-ship-it) |
 | deep-knock | [@deep-knock](https://github.com/deep-knock) |
 
+| madjid-54  | [@madjid-54 ](https://github.com/madjid-54) |
 ## Resources
 
 - [Git Documentation](https://git-scm.com/doc)
